@@ -29,25 +29,15 @@ A dedicated physical Pomodoro timer built with an ESP32 and MicroPython. It sits
 | Red LED (Focus) | GPIO 25 | Through 220-ohm resistor to GND |
 | Green LED (Short Break) | GPIO 26 | Through 220-ohm resistor to GND |
 | Yellow LED (Long Break) | GPIO 27 | Through 220-ohm resistor to GND |
-| Push Button (Start/Pause) | GPIO 32 | Directly to GND (uses internal pull-up) |
+| Push Button (Start/Pause) | GPIO 32 | Directly to GND |
 
 ## Setup
 
 1. Flash MicroPython onto the ESP32 if it is not already installed.
 2. Open `main.py` and enter your Wi-Fi credentials:
    ```python
-   wifiSsid = "YOUR_WIFI_SSID"
-   wifiPassword = "YOUR_WIFI_PASSWORD"
-
-```
-
-3. Find your ESP32's serial port:
-```bash
-mpremote connect list
-
-```
-
-
+   wifiSsid = "SSID"
+   wifiPassword = "Password"
 4. Upload `main.py` to the board (replace `/dev/ttyUSB0` with your port):
 ```bash
 mpremote connect /dev/ttyUSB0 cp main.py :main.py

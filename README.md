@@ -1,4 +1,3 @@
-```markdown
 # ESP32 Focus Timer
 
 A dedicated physical Pomodoro timer built with an ESP32 and MicroPython. It sits on your desk and uses LEDs to show your current session so you do not have to check a phone or computer screen.
@@ -70,7 +69,3 @@ mpremote connect /dev/ttyUSB0
 * **Start / Pause:** Press the physical button on the breadboard. All LEDs turn off when paused.
 * **Change Timer Lengths:** Open `http://<ESP32_IP>` in a browser on the same Wi-Fi network, enter your preferred minutes for Focus, Short Break, and Long Break, and click **Save and Reset**.
 * **Defaults:** 25 min Focus, 5 min Short Break, 15 min Long Break. Custom settings reset to defaults if the board loses power.
-
-```
-
-```

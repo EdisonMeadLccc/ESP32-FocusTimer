@@ -35,9 +35,9 @@ A dedicated physical Pomodoro timer built with an ESP32 and MicroPython. It sits
 
 1. Flash MicroPython onto the ESP32 if it is not already installed.
 2. Open `main.py` and enter your Wi-Fi credentials:
-   ```python
-   wifiSsid = "SSID"
-   wifiPassword = "Password"
+```python
+wifiSsid = "SSID"
+wifiPassword = "Password"
 4. Upload `main.py` to the board (replace `/dev/ttyUSB0` with your port):
 ```bash
 mpremote connect /dev/ttyUSB0 cp main.py :main.py

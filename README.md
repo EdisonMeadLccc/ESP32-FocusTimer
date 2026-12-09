@@ -40,6 +40,16 @@ flowchart LR
         GND["GND"]
     end
 
+    ```mermaid
+flowchart LR
+    subgraph ESP32["ESP32 Dev Board"]
+        P25["GPIO 25"]
+        P26["GPIO 26"]
+        P27["GPIO 27"]
+        P32["GPIO 32 (Internal PULL_UP)"]
+        GND["GND"]
+    end
+
     R_LED(["Red LED (Focus)"])
     G_LED(["Green LED (Short Break)"])
     Y_LED(["Yellow LED (Long Break)"])
@@ -56,6 +66,7 @@ flowchart LR
     P27 -->|Anode +| Y_LED -->|Cathode -| R3 --> GND_RAIL
     P32 --> BTN --> GND_RAIL
     GND_RAIL --- GND
+```
 
 ## Setup
 

@@ -31,6 +31,32 @@ A dedicated physical Pomodoro timer built with an ESP32 and MicroPython. It sits
 | Yellow LED (Long Break) | GPIO 27 | Through 220-ohm resistor to GND |
 | Push Button (Start/Pause) | GPIO 32 | Directly to GND |
 
+flowchart LR
+    subgraph ESP32["ESP32 Dev Board"]
+        P25["GPIO 25"]
+        P26["GPIO 26"]
+        P27["GPIO 27"]
+        P32["GPIO 32 (Internal PULL_UP)"]
+        GND["GND"]
+    end
+
+    R_LED(["Red LED (Focus)"])
+    G_LED(["Green LED (Short Break)"])
+    Y_LED(["Yellow LED (Long Break)"])
+
+    R1["220Ω Resistor"]
+    R2["220Ω Resistor"]
+    R3["220Ω Resistor"]
+
+    BTN{{"Push Button (Start/Pause)"}}
+    GND_RAIL(("Common GND Rail"))
+
+    P25 -->|Anode +| R_LED -->|Cathode -| R1 --> GND_RAIL
+    P26 -->|Anode +| G_LED -->|Cathode -| R2 --> GND_RAIL
+    P27 -->|Anode +| Y_LED -->|Cathode -| R3 --> GND_RAIL
+    P32 --> BTN --> GND_RAIL
+    GND_RAIL --- GND
+
 ## Setup
 
 1. Flash MicroPython onto the ESP32 if it is not already installed.
